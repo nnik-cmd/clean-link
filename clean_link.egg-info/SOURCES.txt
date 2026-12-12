@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+clean_link/__init__.py
+clean_link.egg-info/PKG-INFO
+clean_link.egg-info/SOURCES.txt
+clean_link.egg-info/dependency_links.txt
+clean_link.egg-info/entry_points.txt
+clean_link.egg-info/top_level.txt

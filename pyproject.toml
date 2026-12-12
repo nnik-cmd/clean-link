@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clean-link"
+version = "0.1.0"
+description = "Clean tracking parameters from URLs"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "nnik-cmd"}
+]
+license = {text = "MIT"}
+
+[project.scripts]
+clean-link = "clean_link:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

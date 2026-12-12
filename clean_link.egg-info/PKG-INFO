@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: clean-link
+Version: 0.1.0
+Summary: Clean tracking parameters from URLs
+Author: nnik-cmd
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+\# clean-link
+
+
+
+A simple CLI tool that removes tracking parameters from URLs.
+
+
+
+\## Install
+
+
+
+\### From GitHub
+
+
+
+```bash
+
+pip install git+https://github.com/nnik-cmd/clean-link.git
+
